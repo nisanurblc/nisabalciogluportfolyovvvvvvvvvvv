@@ -1,0 +1,294 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #5e5643;
+  font-family: 'Poppins', sans-serif;
+  min-height: 100vh;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+
+.logo {
+  position: fixed;
+  top: 2px;
+  left: 40px;
+  width: 100px;
+  height: auto;
+  z-index: 1001;
+}
+
+
+.menu-container {
+ 
+  padding: 30px;
+  position: fixed;
+  top: 0;
+  left:0;
+  width: 100%;
+  z-index: 1000;
+  box-sizing: border-box;
+}
+
+
+.menu {
+  display: flex;
+ align-items: center;
+  justify-content: space-between;
+
+  width: 100%;
+}
+.back-button{
+     position: fixed;
+  top: 30px;
+  left: 30px;
+  text-decoration: none;
+  font-size: 24px;
+  color: rgb(0, 0, 0);
+  font-weight: bold;
+  transition: color 0.3s; 
+}
+.back-button:hover {
+  color: rgb(116, 116, 116);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.plan1{
+max-width: 500px;
+  width: 90%;
+  border: rgb(0, 0, 0) solid; 
+  height: auto;
+}
+.caption{
+ 
+  color: beige;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: rgb(0, 0, 0);
+  font-weight: 500;
+  font-size: 18px;
+  transition: color 0.3s ease;
+}
+
+
+.nav-links a:not(:last-child)::after {
+  content: "|";
+  margin-left: 25px;
+  color: rgb(130, 48, 48);
+  font-weight: normal;
+}
+
+
+.nav-links a:hover {
+  color: #ffffff;
+}
+.image-section {
+ text-align: center; 
+margin-top: 100px;
+margin-bottom: 100px;
+
+}
+details {
+  margin-top: 20px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.project-item {
+  text-align: center;
+  margin-top: 200px;
+}
+
+.project-image {
+  max-width: 500px;
+  width: 90%;
+  border: 1px solid black;
+  display: block;
+  margin: 0 auto;
+}
+
+
+
+summary.caption {
+  list-style: none; 
+  color: rgb(255, 255, 255);
+  font-size: 16px;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+summary.caption:hover {
+  color: rgb(255, 255, 255);
+}
+
+.info-text {
+  color: rgb(165, 165, 165);
+  font-size: 14px;
+  margin-top: 10px;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.4;
+  text-align: center;
+}
+.plan2 {
+  display: block;
+  margin: 200px auto 0 auto;
+  max-width: 500px;      
+  height: auto;       
+  width: 90%;     
+  border: rgb(0, 0, 0) solid;
+}
+ .resim-iki{
+  text-align: center;
+  gap: 20px;
+ }
+ 
+ .plan3{
+  display: block;
+  margin: 200px auto 0 auto;
+  max-width: 500px;      
+  height: auto;       
+  width: 90%;     
+  border: rgb(0, 0, 0) solid;
+
+ }
+
+
+
+
+.flex{
+    display: flex;
+}
+.menu h1 {
+  font-size: 20px;
+  font-weight: 600;
+  color: rgb(255, 255, 255);
+  margin: 0;
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 100px;
+}
+
+@media (max-width: 768px) {
+  .menu {
+    flex-direction: column; 
+    gap: 10px;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .menu h1 {
+    margin-left: 0; 
+    text-align: center;
+  }
+
+  .logo {
+    position: static;
+    margin: 0 auto;
+    display: block;
+  }
+}
+
+  
+.about-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 200px;
+}
+
+.about-photo {
+  width: 220px;
+  border: 2px solid black;
+
+}
+
+.about-text {
+  max-width: 400px;
+}
+
+.about-text h2 {
+  margin-bottom: 10px;
+}
+
+/* 📱 MOBILE */
+@media (max-width: 768px) {
+  .about-container {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+.intro {
+  min-height: 100vh;
+  display: flex;
+  justify-content: flex-start;   /* ORTADAN ALDIK */
+  align-items: center;
+  padding-left: 120px;           /* YAZI SOLDA */
+}
+
+.hover-text {
+  position: relative;
+  max-width: 520px;
+  font-size: 18px;
+  line-height: 1.6;
+  color: rgb(255, 255, 255);
+}
+
+/* FOTO */
+.hover-image {
+  position: absolute;
+  top: 50%;
+  left: 110%;          /* YAZININ SAĞINA */
+  width: 220px;
+  transform: translateY(-50%);
+  display: none;
+}
+
+/* HOVER */
+.hover-text:hover .hover-image {
+  display: block;}
+  .hero {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+
+  background-image: url("Gemini_Generated_Image_ilk5s1ilk5s1ilk5.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  z-index: -1;
+}
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 1.2s ease, transform 1.2s ease;
+  color: #ffffff;
+}
+.intro.fade-in {
+  font-size: 64px;      /* büyüklük */
+  font-weight: 700;     /* kalınlık */
+  color: white;
+  text-align: center;
+  letter-spacing: 2px;
+}
